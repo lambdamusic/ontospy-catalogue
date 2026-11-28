@@ -122,3 +122,56 @@
   fibo: {release: 2026Q3, include: [BE/], exclude: [BE/AllBE]}
   accept: application/rdf+xml
   namespaces: [https://spec.edmcouncil.org/fibo/ontology/BE/]
+
+- id: omg-commons
+  title: OMG Commons Ontology Library
+  description: Common concepts (identifiers, parties, organisations, dates, quantities...) that FIBO builds on. Every module except the AboutCommons aggregator and the mapping to OWL-Time.
+  homepage: https://www.omg.org/spec/Commons/
+  version: "1.3"
+  licence: MIT
+  licence_url: https://www.omg.org/spec/Commons/20250801/Identifiers.rdf
+  accept: application/rdf+xml
+  namespaces: [https://www.omg.org/spec/Commons/]
+  sources:
+    - https://www.omg.org/spec/Commons/20250801/AnnotationVocabulary.rdf
+    - https://www.omg.org/spec/Commons/20250801/BusinessAuthorizations.rdf
+    - https://www.omg.org/spec/Commons/20250801/Classifiers.rdf
+    - https://www.omg.org/spec/Commons/20250801/CodesAndCodeSets.rdf
+    - https://www.omg.org/spec/Commons/20250801/Collections.rdf
+    - https://www.omg.org/spec/Commons/20250801/ContextualDesignators.rdf
+    - https://www.omg.org/spec/Commons/20250801/ContextualIdentifiers.rdf
+    - https://www.omg.org/spec/Commons/20250801/DatesAndTimes.rdf
+    - https://www.omg.org/spec/Commons/20250801/Designators.rdf
+    - https://www.omg.org/spec/Commons/20250801/Documents.rdf
+    - https://www.omg.org/spec/Commons/20250801/Identifiers.rdf
+    - https://www.omg.org/spec/Commons/20250801/Languages.rdf
+    - https://www.omg.org/spec/Commons/20250801/Locations.rdf
+    - https://www.omg.org/spec/Commons/20250801/Organizations.rdf
+    - https://www.omg.org/spec/Commons/20250801/PartiesAndSituations.rdf
+    - https://www.omg.org/spec/Commons/20250801/QuantitiesAndUnits.rdf
+    - https://www.omg.org/spec/Commons/20250801/RegistrationAuthorities.rdf
+    - https://www.omg.org/spec/Commons/20250801/RegulatoryAgencies.rdf
+    - https://www.omg.org/spec/Commons/20250801/RolesAndCompositions.rdf
+    - https://www.omg.org/spec/Commons/20250801/SitesAndFacilities.rdf
+    - https://www.omg.org/spec/Commons/20250801/StructuredCollections.rdf
+    - https://www.omg.org/spec/Commons/20250801/TextDatatype.rdf
+
+- id: omg-lcc
+  title: Languages, Countries and Codes (LCC)
+  description: ISO 639 languages, ISO 3166 countries and subdivisions, UN M49 regions. The core modules; the 219 per-country subdivision files are left out.
+  homepage: https://www.omg.org/spec/LCC/
+  version: "1.2"
+  licence: MIT
+  licence_url: https://www.omg.org/spec/LCC/20211101/Countries/CountryRepresentation.rdf
+  accept: application/rdf+xml
+  namespaces: [https://www.omg.org/spec/LCC/]
+  sources:
+    - https://www.omg.org/spec/LCC/20211101/Countries/CountryRepresentation.rdf
+    - https://www.omg.org/spec/LCC/20211101/Countries/ISO3166-1-CountryCodes.rdf
+    - https://www.omg.org/spec/LCC/20211101/Countries/ISO3166-1-CountryCodes-Adjunct.rdf
+    - https://www.omg.org/spec/LCC/20211101/Countries/ISO3166-2-SubdivisionCodes.rdf
+    - https://www.omg.org/spec/LCC/20211101/Countries/ISO3166-2-SubdivisionCodes-Adjunct.rdf
+    - https://www.omg.org/spec/LCC/20211101/Countries/UN-M49-RegionCodes.rdf
+    - https://www.omg.org/spec/LCC/20211101/Languages/LanguageRepresentation.rdf
+    - https://www.omg.org/spec/LCC/20211101/Languages/ISO639-1-LanguageCodes.rdf
+    - https://www.omg.org/spec/LCC/20211101/Languages/ISO639-2-LanguageCodes.rdf
