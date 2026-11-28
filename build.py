@@ -4,7 +4,7 @@ Build the catalogue: fetch every entry's sources, index them with `ontospy index
 the licence and the size, and write the site that the ontospy-ios app downloads from:
 
     site/catalogue.json                       one record per ontology (its manifest, plus
-                                              url, sha256 and sizes)
+                                              url, sha256, content_sha256 and sizes)
     site/indexes/<id>.ontospy-sqlite.gz       the indexes, gzip-compressed
     site/index.html                           a plain list, for people
 
@@ -33,7 +33,7 @@ import urllib.request
 
 import yaml
 
-from ontospy.index import build_index, read_manifest
+from ontospy.index import build_index, read_manifest, dump_index
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CATALOGUE = os.path.join(HERE, "catalogue.yml")
@@ -159,7 +159,11 @@ def build_entry(e, out_dir):
     with open(gz, "rb") as f:
         sha = hashlib.sha256(f.read()).hexdigest()
     record = read_manifest(path)
+    # what changed, as opposed to when it was built: the dump leaves out build_date and
+    # producer, so a weekly rebuild of unchanged sources keeps the same content_sha256
+    dump = json.dumps(dump_index(path), sort_keys=True, ensure_ascii=False).encode("utf-8")
     record.update({
+        "content_sha256": hashlib.sha256(dump).hexdigest(),
         "bundled": bool(e.get("bundled")),
         "homepage": e["homepage"],
         "licence_url": e["licence_url"],
