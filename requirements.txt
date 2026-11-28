@@ -1,0 +1,3 @@
+# ontospy index is on master, not yet in a release
+ontospy @ git+https://github.com/lambdamusic/Ontospy@master
+PyYAML>=6

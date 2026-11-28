@@ -1,0 +1,124 @@
+# The ontologies in the catalogue. One entry per ontology; build.py turns each into an index.
+#
+# Required: id (lowercase slug, never changed once published), title, licence (an SPDX id
+# from the list in build.py: only licences that allow redistributing a derived file),
+# licence_url (where the licence is stated), homepage.
+# Sources: either `sources` (a list of URLs) or `fibo` (a FIBO release and module prefixes).
+# Optional: description, version, namespaces (the ontology's own; by default the most
+# common namespace among its entities), include_base_schemas (for RDF, RDFS and OWL
+# themselves), bundled (shipped inside the app as well), accept (an Accept header for
+# servers that negotiate content).
+#
+# To suggest an ontology, open a pull request adding an entry. Check the licence first.
+
+# --- bundled in the app: the small core -------------------------------------------------
+
+- id: rdf
+  title: RDF Concepts Vocabulary
+  homepage: https://www.w3.org/TR/rdf11-concepts/
+  licence: W3C-20150513
+  licence_url: https://www.w3.org/copyright/software-license-2015/
+  sources: [https://www.w3.org/1999/02/22-rdf-syntax-ns.ttl]
+  include_base_schemas: true
+  namespaces: [http://www.w3.org/1999/02/22-rdf-syntax-ns#]
+  bundled: true
+
+- id: rdfs
+  title: RDF Schema
+  homepage: https://www.w3.org/TR/rdf-schema/
+  licence: W3C-20150513
+  licence_url: https://www.w3.org/copyright/software-license-2015/
+  sources: [https://www.w3.org/2000/01/rdf-schema.ttl]
+  include_base_schemas: true
+  namespaces: [http://www.w3.org/2000/01/rdf-schema#]
+  bundled: true
+
+- id: owl
+  title: OWL 2 Schema Vocabulary
+  homepage: https://www.w3.org/TR/owl2-overview/
+  licence: W3C-20150513
+  licence_url: https://www.w3.org/copyright/software-license-2015/
+  sources: [https://www.w3.org/2002/07/owl.ttl]
+  include_base_schemas: true
+  namespaces: [http://www.w3.org/2002/07/owl#]
+  bundled: true
+
+- id: skos
+  title: SKOS Simple Knowledge Organization System
+  homepage: https://www.w3.org/TR/skos-reference/
+  licence: W3C-20150513
+  licence_url: https://www.w3.org/copyright/software-license-2015/
+  sources: [https://www.w3.org/2004/02/skos/core.rdf]
+  bundled: true
+
+- id: dcterms
+  title: DCMI Metadata Terms
+  homepage: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
+  licence: CC-BY-4.0
+  licence_url: https://www.dublincore.org/about/copyright/
+  sources: [https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl]
+  bundled: true
+
+- id: foaf
+  title: FOAF Vocabulary
+  homepage: http://xmlns.com/foaf/spec/
+  licence: CC-BY-1.0
+  licence_url: http://xmlns.com/foaf/spec/
+  sources: [http://xmlns.com/foaf/spec/index.rdf]
+  bundled: true
+
+- id: prov-o
+  title: PROV-O, the PROV Ontology
+  homepage: https://www.w3.org/TR/prov-o/
+  licence: W3C-20150513
+  licence_url: https://www.w3.org/copyright/software-license-2015/
+  sources: [https://www.w3.org/ns/prov-o.ttl]
+  bundled: true
+
+- id: dcat
+  title: Data Catalog Vocabulary (DCAT) 3
+  homepage: https://www.w3.org/TR/vocab-dcat-3/
+  licence: CC-BY-4.0
+  licence_url: https://www.w3.org/ns/dcat3.ttl
+  sources: [https://www.w3.org/ns/dcat3.ttl]
+  bundled: true
+
+- id: org
+  title: The Organization Ontology
+  homepage: https://www.w3.org/TR/vocab-org/
+  licence: PDDL-1.0
+  licence_url: https://www.w3.org/ns/org.ttl
+  sources: [https://www.w3.org/ns/org.ttl]
+  bundled: true
+
+# --- downloadable -----------------------------------------------------------------------
+
+- id: schema-org
+  title: Schema.org
+  homepage: https://schema.org/
+  licence: CC-BY-SA-3.0
+  licence_url: https://schema.org/docs/terms.html
+  sources: [https://schema.org/version/latest/schemaorg-current-https.ttl]
+  namespaces: [https://schema.org/]
+
+- id: fibo-fnd
+  title: FIBO Foundations (FND)
+  description: The Financial Industry Business Ontology's foundations, every FND module of the release.
+  homepage: https://spec.edmcouncil.org/fibo/
+  version: 2026Q3
+  licence: MIT
+  licence_url: https://github.com/edmcouncil/fibo/blob/master/LICENSE
+  fibo: {release: 2026Q3, include: [FND/], exclude: [FND/AllFND]}
+  accept: application/rdf+xml
+  namespaces: [https://spec.edmcouncil.org/fibo/ontology/FND/]
+
+- id: fibo-be
+  title: FIBO Business Entities (BE)
+  description: The Financial Industry Business Ontology's business entities, every BE module of the release. Builds on FIBO FND.
+  homepage: https://spec.edmcouncil.org/fibo/
+  version: 2026Q3
+  licence: MIT
+  licence_url: https://github.com/edmcouncil/fibo/blob/master/LICENSE
+  fibo: {release: 2026Q3, include: [BE/], exclude: [BE/AllBE]}
+  accept: application/rdf+xml
+  namespaces: [https://spec.edmcouncil.org/fibo/ontology/BE/]
