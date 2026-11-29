@@ -31,6 +31,7 @@ import sys
 import urllib.parse
 import urllib.request
 
+import rdflib
 import yaml
 
 from ontospy.index import build_index, read_manifest, dump_index
@@ -51,7 +52,7 @@ LICENCES = {
 
 REQUIRED = ("id", "title", "licence", "licence_url", "homepage")
 OPTIONAL = ("description", "version", "namespaces", "include_base_schemas", "bundled",
-            "accept", "sources", "fibo")
+            "accept", "sources", "fibo", "only_own_subjects")
 
 FIBO_TREE = "https://api.github.com/repos/edmcouncil/fibo/git/trees/master_%s?recursive=1"
 FIBO_SPEC = "https://spec.edmcouncil.org/fibo/ontology/master/%s/%s"
@@ -80,6 +81,8 @@ def load_catalogue():
                  % (e["id"], e["licence"]))
         if bool(e.get("sources")) == bool(e.get("fibo")):
             fail("%s: give either `sources` or `fibo`, not both or neither" % e["id"])
+        if e.get("only_own_subjects") and not e.get("namespaces"):
+            fail("%s: only_own_subjects needs `namespaces`" % e["id"])
     return entries
 
 
@@ -125,16 +128,36 @@ def cached(entry_id, url, accept):
     return path
 
 
-def set_source_files(index_path, manifest_path, urls):
-    """Record the source URLs, not the cache paths, in the index and its manifest copy"""
-    value = json.dumps(urls)
+def own_subjects(entry_id, paths, namespaces):
+    """The sources as one Turtle file without the triples whose subject is an IRI outside
+    the ontology's namespaces. Schema.org declares the terms it maps to (`snomed:…`,
+    `cmns-loc:Address`) as bare `rdfs:Class` stubs; without them those terms are external,
+    as they should be, rather than listed among schema.org's own classes."""
+    g = rdflib.Graph()
+    for path in paths:
+        g.parse(path)
+    for s, p, o in list(g):
+        if isinstance(s, rdflib.URIRef) and not any(str(s).startswith(ns) for ns in namespaces):
+            g.remove((s, p, o))
+    out = os.path.join(HERE, "build", "filtered", entry_id + ".ttl")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    g.serialize(out, format="turtle")
+    return [out]
+
+
+def set_manifest(index_path, manifest_path, values):
+    """Overwrite manifest values in the index and its manifest copy: the source URLs rather
+    than the cache paths, and a description from catalogue.yml over the ontology's own"""
     db = sqlite3.connect(index_path)
-    db.execute("UPDATE manifest SET value = ? WHERE key = 'source_files'", (value,))
+    for key, value in values.items():
+        stored = value if isinstance(value, str) else json.dumps(value)
+        db.execute("DELETE FROM manifest WHERE key = ?", (key,))
+        db.execute("INSERT INTO manifest (key, value) VALUES (?, ?)", (key, stored))
     db.commit()
     db.close()
     with open(manifest_path, encoding="utf-8") as f:
         m = json.load(f)
-    m["source_files"] = urls
+    m.update(values)
     with open(manifest_path, "w", encoding="utf-8") as f:
         json.dump(m, f, indent=2, ensure_ascii=False)
         f.write("\n")
@@ -144,12 +167,17 @@ def build_entry(e, out_dir):
     urls = fibo_sources(e["fibo"]) if e.get("fibo") else list(e["sources"])
     accept = e.get("accept")
     paths = [cached(e["id"], u, accept) for u in urls]
+    if e.get("only_own_subjects"):
+        paths = own_subjects(e["id"], paths, e["namespaces"])
     path = build_index(paths, out_dir, id=e["id"], title=e["title"], version=e.get("version"),
                        licence=e["licence"], source_url=e["homepage"],
                        namespaces=e.get("namespaces"),
                        include_base_schemas=bool(e.get("include_base_schemas")),
                        producer="catalogue")
-    set_source_files(path, os.path.join(out_dir, "%s.manifest.json" % e["id"]), urls)
+    values = {"source_files": urls}
+    if e.get("description"):
+        values["description"] = e["description"]
+    set_manifest(path, os.path.join(out_dir, "%s.manifest.json" % e["id"]), values)
     gz = os.path.join(SITE, "indexes", e["id"] + ".ontospy-sqlite.gz")
     with open(path, "rb") as src, gzip.GzipFile(gz, "wb", mtime=0) as dst:
         shutil.copyfileobj(src, dst)

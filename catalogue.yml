@@ -7,7 +7,9 @@
 # Optional: description, version, namespaces (the ontology's own; by default the most
 # common namespace among its entities), include_base_schemas (for RDF, RDFS and OWL
 # themselves), bundled (shipped inside the app as well), accept (an Accept header for
-# servers that negotiate content).
+# servers that negotiate content), only_own_subjects (drop triples whose subject is an IRI
+# outside `namespaces`: for sources that declare other vocabularies' terms as stubs).
+# A description here replaces the ontology's own in the index and the catalogue.
 #
 # To suggest an ontology, open a pull request adding an entry. Check the licence first.
 
@@ -25,6 +27,7 @@
 
 - id: rdfs
   title: RDF Schema
+  description: The vocabulary for describing classes and properties in RDF, the base that OWL and SKOS build on.
   homepage: https://www.w3.org/TR/rdf-schema/
   licence: W3C-20150513
   licence_url: https://www.w3.org/copyright/software-license-2015/
@@ -38,6 +41,7 @@
   homepage: https://www.w3.org/TR/owl2-overview/
   licence: W3C-20150513
   licence_url: https://www.w3.org/copyright/software-license-2015/
+  version: "2 (2009-11-15)"
   sources: [https://www.w3.org/2002/07/owl.ttl]
   include_base_schemas: true
   namespaces: [http://www.w3.org/2002/07/owl#]
@@ -53,6 +57,7 @@
 
 - id: dcterms
   title: DCMI Metadata Terms
+  description: The Dublin Core terms for describing resources (title, creator, date, subject, licence...), used across the web of data.
   homepage: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
   licence: CC-BY-4.0
   licence_url: https://www.dublincore.org/about/copyright/
@@ -95,11 +100,15 @@
 
 - id: schema-org
   title: Schema.org
+  description: The shared vocabulary for structured data on web pages, used by search engines. Core and pending terms; terms of other vocabularies it maps to are external.
   homepage: https://schema.org/
+  # pinned to a release, so the version is right; bump both together
+  version: "30.1"
   licence: CC-BY-SA-3.0
   licence_url: https://schema.org/docs/terms.html
-  sources: [https://schema.org/version/latest/schemaorg-current-https.ttl]
+  sources: [https://schema.org/version/30.1/schemaorg-current-https.ttl]
   namespaces: [https://schema.org/]
+  only_own_subjects: true
 
 - id: fibo-fnd
   title: FIBO Foundations (FND)
