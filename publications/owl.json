@@ -1,0 +1,190 @@
+{
+  "format_version": "0.1",
+  "id": "owl",
+  "generated": "2026-11-29T18:28:49Z",
+  "source": "OpenAlex",
+  "search": "\"OWL 2\" web ontology language",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W2139315672",
+      "title": "OWL 2: The next step for OWL",
+      "authors": [
+        "Bernardo Cuenca Grau",
+        "Ian R. Horrocks",
+        "Boris Motik"
+      ],
+      "more_authors": true,
+      "year": 2008,
+      "venue": "Journal of Web Semantics",
+      "cited_by": 1066,
+      "url": "https://doi.org/10.2139/ssrn.3199412",
+      "oa_url": "https://doi.org/10.2139/ssrn.3199412",
+      "pdf_url": null,
+      "pinned": true
+    },
+    {
+      "openalex": "https://openalex.org/W2153279156",
+      "title": "OWL 2 Web Ontology Language Primer (Second Edition)",
+      "authors": [
+        "Pascal Hitzler",
+        "Markus Krötzsch",
+        "Bijan Parsia"
+      ],
+      "more_authors": true,
+      "year": 2012,
+      "venue": "CORE Scholar (Wright State University)",
+      "cited_by": 579,
+      "url": "https://openalex.org/W2153279156",
+      "oa_url": "https://www.w3.org/2012/pdf/REC-owl2-primer-20121211.pdf",
+      "pdf_url": "https://www.w3.org/2012/pdf/REC-owl2-primer-20121211.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2106356140",
+      "title": "OWL 2 Web Ontology Language: structural specification and functional-style syntax",
+      "authors": [
+        "Boris Motik",
+        "Peter F. Patel‐Schneider",
+        "Bijan Parsia"
+      ],
+      "more_authors": true,
+      "year": 2008,
+      "venue": "UvA-DARE (University of Amsterdam)",
+      "cited_by": 383,
+      "url": "https://openalex.org/W2106356140",
+      "oa_url": "https://www.w3.org/2007/OWL/draft/owl2-syntax/all.pdf",
+      "pdf_url": "https://www.w3.org/2007/OWL/draft/owl2-syntax/all.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2248098515",
+      "title": "OWL 2 Web Ontology Language: Profiles",
+      "authors": [
+        "Bernardo Cuenca Grau"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": null,
+      "cited_by": 100,
+      "url": "https://openalex.org/W2248098515",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2151320434",
+      "title": "OWL 2 Web Ontology Language Direct Semantics",
+      "authors": [
+        "Boris Motik",
+        "F. Patel-Schneider"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": null,
+      "cited_by": 130,
+      "url": "https://openalex.org/W2151320434",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2149017759",
+      "title": "Fuzzy ontology representation using OWL 2",
+      "authors": [
+        "Fernando Bobillo",
+        "Umberto Straccia"
+      ],
+      "more_authors": false,
+      "year": 2011,
+      "venue": "International Journal of Approximate Reasoning",
+      "cited_by": 387,
+      "url": "https://doi.org/10.1016/j.ijar.2011.05.003",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0888613X11000855/pdf",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0888613X11000855/pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2144573571",
+      "title": "OWL 2 Web Ontology Language",
+      "authors": [
+        "Manchester Syntax",
+        "Matthew Horridge",
+        "Peter F. Patel‐Schneider"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": null,
+      "cited_by": 53,
+      "url": "https://openalex.org/W2144573571",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2409696744",
+      "title": "OWL 2 Web Ontology Language Manchester Syntax (Second Edition)",
+      "authors": [
+        "Matthew Horridge",
+        "Peter F. Patel‐Schneider"
+      ],
+      "more_authors": false,
+      "year": 2012,
+      "venue": null,
+      "cited_by": 146,
+      "url": "https://openalex.org/W2409696744",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2188716465",
+      "title": "OWL 2 Web Ontology Language RDF-Based Semantics",
+      "authors": [
+        "Jeremy J. Carroll",
+        "Iván Herman",
+        "Peter F. Patel‐Schneider"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": null,
+      "cited_by": 75,
+      "url": "https://openalex.org/W2188716465",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2114434309",
+      "title": "OWL 2 Web Ontology Language New Features and Rationale",
+      "authors": [
+        "Christine Golbreich",
+        "Evan K. Wallace",
+        "Peter F. Patel‐Schneider"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": null,
+      "cited_by": 77,
+      "url": "https://openalex.org/W2114434309",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2110069048",
+      "title": "Representing fuzzy ontologies in OWL 2",
+      "authors": [
+        "Fernando Bobillo",
+        "Umberto Straccia"
+      ],
+      "more_authors": false,
+      "year": 2010,
+      "venue": "IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
+      "cited_by": 50,
+      "url": "https://doi.org/10.1109/fuzzy.2010.5584661",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    }
+  ]
+}

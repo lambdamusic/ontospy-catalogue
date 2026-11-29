@@ -1,0 +1,172 @@
+{
+  "format_version": "0.1",
+  "id": "foaf",
+  "generated": "2026-11-29T18:28:51Z",
+  "source": "OpenAlex",
+  "search": "\"Friend of a Friend\" FOAF",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W2149350752",
+      "title": "FOAF: Connecting People on the Semantic Web",
+      "authors": [
+        "Mike Graves",
+        "Adam Constabaris",
+        "Dan Brickley"
+      ],
+      "more_authors": false,
+      "year": 2007,
+      "venue": "Cataloging & Classification Quarterly",
+      "cited_by": 138,
+      "url": "https://doi.org/10.1300/j104v43n03_10",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1555413277",
+      "title": "FOAF: Friend of a Friend",
+      "authors": [
+        "Liyang Yu"
+      ],
+      "more_authors": false,
+      "year": 2010,
+      "venue": "Springer eBooks",
+      "cited_by": 7,
+      "url": "https://doi.org/10.1007/978-3-642-15970-1_7",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W118100702",
+      "title": "Linking social networks on the web with FOAF: a semantic web case study",
+      "authors": [
+        "Jennifer Golbeck",
+        "Matthew Rothstein"
+      ],
+      "more_authors": false,
+      "year": 2008,
+      "venue": "National Conference on Artificial Intelligence",
+      "cited_by": 164,
+      "url": "https://openalex.org/W118100702",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2164946090",
+      "title": "How the Semantic Web is Being Used: An Analysis of FOAF Documents",
+      "authors": [
+        "Li Ding",
+        "Lina Zhou",
+        "Tim Finin"
+      ],
+      "more_authors": true,
+      "year": 2005,
+      "venue": "Hawaii International Conference on System Sciences (HICSS)",
+      "cited_by": 167,
+      "url": "https://doi.org/10.1109/hicss.2005.299",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1975330620",
+      "title": "Social Networks Applied",
+      "authors": [
+        "Steffen Staab",
+        "Pedro Domingos",
+        "Peter Mika"
+      ],
+      "more_authors": true,
+      "year": 2005,
+      "venue": "IEEE Intelligent Systems",
+      "cited_by": 311,
+      "url": "https://doi.org/10.1109/mis.2005.16",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2265991260",
+      "title": "FOAF Vocabulary Specification",
+      "authors": [
+        "Dan Brickley"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": null,
+      "cited_by": 169,
+      "url": "https://openalex.org/W2265991260",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1550973665",
+      "title": "Redes sociales en Internet: aplicación FOAF (Friend-of-a-Friend)",
+      "authors": [
+        "Maidelyn Díaz Pérez"
+      ],
+      "more_authors": false,
+      "year": 2007,
+      "venue": "Acimed",
+      "cited_by": 4,
+      "url": "https://openalex.org/W1550973665",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3111873170",
+      "title": "Friend of a Friend with Benefits ontology (FOAF+): extending a social network ontology for public health",
+      "authors": [
+        "Muhammad “Tuan” Amith",
+        "Kayo Fujimoto",
+        "Rebecca L. Mauldin"
+      ],
+      "more_authors": true,
+      "year": 2020,
+      "venue": "BMC Medical Informatics and Decision Making",
+      "cited_by": 17,
+      "url": "https://doi.org/10.1186/s12911-020-01287-8",
+      "oa_url": "https://link.springer.com/content/pdf/10.1186/s12911-020-01287-8.pdf",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1186/s12911-020-01287-8.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2137685284",
+      "title": "D-FOAF: Distributed Identity Management with Access Rights Delegation",
+      "authors": [
+        "Sebastian Ryszard Kruk",
+        "Sławomir Grzonkowski",
+        "Adam Gzella"
+      ],
+      "more_authors": true,
+      "year": 2006,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 134,
+      "url": "https://doi.org/10.1007/11836025_15",
+      "oa_url": "http://hdl.handle.net/10379/666",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1976457156",
+      "title": "Semantic analytics on social networks: experiences in addressing the problem of conflict of interest detection",
+      "authors": [
+        "Boanerges Aleman-Meza",
+        "Meenakshi Nagarajan",
+        "Cartic Ramakrishnan"
+      ],
+      "more_authors": true,
+      "year": 2006,
+      "venue": "International World Wide Web Conference (WWW)",
+      "cited_by": 151,
+      "url": "https://doi.org/10.1145/1135777.1135838",
+      "oa_url": "https://doi.org/10.13016/m2kw57n9j",
+      "pdf_url": null,
+      "pinned": false
+    }
+  ]
+}

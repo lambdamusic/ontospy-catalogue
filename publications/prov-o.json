@@ -1,0 +1,173 @@
+{
+  "format_version": "0.1",
+  "id": "prov-o",
+  "generated": "2026-11-29T18:28:52Z",
+  "source": "OpenAlex",
+  "search": "\"PROV-O\" provenance ontology",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W1608781114",
+      "title": "PROV-O: The PROV Ontology",
+      "authors": [
+        "Timothy Lebo",
+        "Satya Sanket Sahoo",
+        "Deborah L. McGuinness"
+      ],
+      "more_authors": true,
+      "year": 2013,
+      "venue": "Research Explorer (The University of Manchester)",
+      "cited_by": 747,
+      "url": "https://openalex.org/W1608781114",
+      "oa_url": "https://research.manchester.ac.uk/en/publications/733f89c6-5e48-44f9-aabc-ae1c276a5602",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2098896780",
+      "title": "PAV ontology: provenance, authoring and versioning",
+      "authors": [
+        "Paolo Ciccarese",
+        "Stian Soiland‐Reyes",
+        "Khalid Belhajjame"
+      ],
+      "more_authors": true,
+      "year": 2013,
+      "venue": "Journal of Biomedical Semantics",
+      "cited_by": 138,
+      "url": "https://doi.org/10.1186/2041-1480-4-37",
+      "oa_url": "https://jbiomedsem.biomedcentral.com/counter/pdf/10.1186/2041-1480-4-37",
+      "pdf_url": "https://jbiomedsem.biomedcentral.com/counter/pdf/10.1186/2041-1480-4-37",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W184506226",
+      "title": "PROV-O: The PROV Ontology Tutorial",
+      "authors": [
+        "Daniel Garijo"
+      ],
+      "more_authors": false,
+      "year": 2013,
+      "venue": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+      "cited_by": 2,
+      "url": "https://openalex.org/W184506226",
+      "oa_url": "https://oa.upm.es/21511/1/DC2013.pdf",
+      "pdf_url": "https://oa.upm.es/21511/1/DC2013.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3151965271",
+      "title": "Due diligence through risk analysis and belief propagation over provenance",
+      "authors": [
+        "Belfrit Victor Batlajery"
+      ],
+      "more_authors": false,
+      "year": 2020,
+      "venue": "ePrints Soton (University of Southampton)",
+      "cited_by": 1,
+      "url": "https://openalex.org/W3151965271",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4289820213",
+      "title": "The prov Ontology",
+      "authors": [
+        "Luc Moreau",
+        "Paul Groth"
+      ],
+      "more_authors": false,
+      "year": 2013,
+      "venue": "Synthesis lectures on data, semantics and knowledge",
+      "cited_by": 13,
+      "url": "https://doi.org/10.1007/978-3-031-79450-6_3",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2921962064",
+      "title": "An Automatable Approach for Triples to PROV-O Mapping",
+      "authors": [
+        "Ayesha Mehmood",
+        "Amna Mehmood",
+        "Bakhtawer Akhtar"
+      ],
+      "more_authors": false,
+      "year": 2019,
+      "venue": "Communications in computer and information science",
+      "cited_by": 1,
+      "url": "https://doi.org/10.1007/978-981-13-6052-7_51",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2953176424",
+      "title": "PGxO and PGxLOD: a reconciliation of pharmacogenomic knowledge of various provenances, enabling further comparison",
+      "authors": [
+        "Pierre Monnin",
+        "Joël Legrand",
+        "Graziella Husson"
+      ],
+      "more_authors": true,
+      "year": 2019,
+      "venue": "BMC Bioinformatics",
+      "cited_by": 49,
+      "url": "https://doi.org/10.1186/s12859-019-2693-9",
+      "oa_url": "https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-019-2693-9",
+      "pdf_url": "https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-019-2693-9",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W7135400729",
+      "title": "A Core Ontology for the Abductive Theory of Method",
+      "authors": [
+        "Tezira Wanyana",
+        "Deshendran Moodley"
+      ],
+      "more_authors": false,
+      "year": 2026,
+      "venue": "International Conference on Agents and Artificial Intelligence (ICAART)",
+      "cited_by": 0,
+      "url": "https://doi.org/10.5220/0014336200004052",
+      "oa_url": "https://doi.org/10.5220/0014336200004052",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3216124527",
+      "title": "Provenance-Based Interpretation of Multi-Agent Information Analysis",
+      "authors": [
+        "Scott Friedman",
+        "Jeffrey M. Rye",
+        "David LaVergne"
+      ],
+      "more_authors": true,
+      "year": 2020,
+      "venue": "arXiv",
+      "cited_by": 5,
+      "url": "https://doi.org/10.48550/arxiv.2011.04016",
+      "oa_url": "https://arxiv.org/pdf/2011.04016",
+      "pdf_url": "https://arxiv.org/pdf/2011.04016",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4412776517",
+      "title": "Representing provenance and track changes of cultural heritage metadata in RDF: a survey of existing approaches",
+      "authors": [
+        "Arcangelo Massari",
+        "Silvio Peroni",
+        "Francesca Tomasi"
+      ],
+      "more_authors": true,
+      "year": 2025,
+      "venue": "Digital Scholarship in the Humanities",
+      "cited_by": 25,
+      "url": "https://doi.org/10.1093/llc/fqaf076",
+      "oa_url": "https://doi.org/10.1093/llc/fqaf076",
+      "pdf_url": null,
+      "pinned": false
+    }
+  ]
+}

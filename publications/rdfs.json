@@ -1,0 +1,170 @@
+{
+  "format_version": "0.1",
+  "id": "rdfs",
+  "generated": "2026-11-29T18:28:48Z",
+  "source": "OpenAlex",
+  "search": "\"RDF Schema\" RDFS",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W1812636409",
+      "title": "Sesame: A Generic Architecture for Storing and Querying RDF and RDF Schema",
+      "authors": [
+        "Jeen Broekstra",
+        "Arjohn Kampman",
+        "Frank van Harmelen"
+      ],
+      "more_authors": false,
+      "year": 2002,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 1240,
+      "url": "https://doi.org/10.1007/3-540-48005-6_7",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1860650736",
+      "title": "Benchmarking RDF Schemas for the Semantic Web",
+      "authors": [
+        "Aimilia Magkanaraki",
+        "Sofia Alexaki",
+        "Vassilis Christophides"
+      ],
+      "more_authors": true,
+      "year": 2002,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 65,
+      "url": "https://doi.org/10.1007/3-540-48005-6_12",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/3-540-48005-6_12.pdf",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/3-540-48005-6_12.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2154687603",
+      "title": "Rdf vocabulary description language 1.0 : Rdf schema",
+      "authors": [
+        "Dan Brickley"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": null,
+      "cited_by": 553,
+      "url": "https://openalex.org/W2154687603",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2139813577",
+      "title": "Minimal Deductive Systems for RDF",
+      "authors": [
+        "Sergio Muñoz",
+        "Jorge Eduardo Pérez Pérez",
+        "Claudio Gutiérrez"
+      ],
+      "more_authors": false,
+      "year": 2007,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 165,
+      "url": "https://doi.org/10.1007/978-3-540-72667-8_6",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-72667-8_6.pdf",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-72667-8_6.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3042009500",
+      "title": "RDF Vocabulary Description Language 1.0 : RDF Schema. W3C Proposed Recommendation",
+      "authors": [
+        "Dan Brickley"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": null,
+      "cited_by": 809,
+      "url": "https://openalex.org/W3042009500",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3023907688",
+      "title": "RDF schema",
+      "authors": [
+        "Dean Allemang",
+        "Jim Hendler"
+      ],
+      "more_authors": false,
+      "year": 2011,
+      "venue": "Elsevier eBooks",
+      "cited_by": 2,
+      "url": "https://doi.org/10.1016/b978-0-12-385965-5.10007-x",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1983077505",
+      "title": "Completeness, decidability and complexity of entailment for RDF Schema and a semantic extension involving the OWL vocabulary",
+      "authors": [
+        "Herman J. ter Horst"
+      ],
+      "more_authors": false,
+      "year": 2005,
+      "venue": "Journal of Web Semantics",
+      "cited_by": 393,
+      "url": "https://doi.org/10.1016/j.websem.2005.06.001",
+      "oa_url": "https://doi.org/10.2139/ssrn.3199251",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1596295448",
+      "title": "The Resource Description Framework (RDF) and its Vocabulary Description Language RDFS",
+      "authors": [
+        "Brian McBride"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": "Springer eBooks",
+      "cited_by": 292,
+      "url": "https://doi.org/10.1007/978-3-540-24750-0_3",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1977416856",
+      "title": "Enabling knowledge representation on the Web by extending RDF Schema",
+      "authors": [
+        "Jeen Broekstra",
+        "Michel C. A. Klein",
+        "Stefan Decker"
+      ],
+      "more_authors": true,
+      "year": 2002,
+      "venue": "Computer Networks",
+      "cited_by": 89,
+      "url": "https://doi.org/10.1016/s1389-1286(02)00217-7",
+      "oa_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-190983",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2159938093",
+      "title": "The Semantic Web: the roles of XML and RDF",
+      "authors": [
+        "Stefan Decker",
+        "Sergey Melnik",
+        "Frank van Harmelen"
+      ],
+      "more_authors": true,
+      "year": 2000,
+      "venue": "IEEE Internet Computing",
+      "cited_by": 892,
+      "url": "https://doi.org/10.1109/4236.877487",
+      "oa_url": "https://research.vu.nl/ws/files/1740479/IEEE-IC00.pdf",
+      "pdf_url": "https://research.vu.nl/ws/files/1740479/IEEE-IC00.pdf",
+      "pinned": false
+    }
+  ]
+}

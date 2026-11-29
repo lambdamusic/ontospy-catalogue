@@ -26,3 +26,14 @@ python build.py foaf skos   # only some; catalogue.json then lists only those
 ```
 
 GitHub Actions builds it on every push to `main`, weekly, and on demand, and publishes `site/` to GitHub Pages.
+
+## Publications
+
+Some entries also have a short list of papers about the ontology, from [OpenAlex](https://openalex.org), which the app shows on the ontology's home. An entry's `publications` block in `catalogue.yml` says how to find them: the search terms, any key papers to pin by DOI, and DOIs to leave out. The lists themselves are in `publications/<id>.json`. They are refreshed on demand, not on every build, because papers about an ontology change slowly:
+
+```
+python publications.py schema-org    # print the list, to tune the search terms
+python publications.py --write       # refresh every list, then commit publications/
+```
+
+`build.py` copies the committed lists to the site and never calls OpenAlex. Set `OPENALEX_API_KEY` to use your own OpenAlex budget; without a key, requests share a small free one.

@@ -1,0 +1,168 @@
+{
+  "format_version": "0.1",
+  "id": "rdf",
+  "generated": "2026-11-29T18:28:47Z",
+  "source": "OpenAlex",
+  "search": "\"Resource Description Framework\"",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W2621104972",
+      "title": "Resource Description Framework",
+      "authors": [
+        "Jeff Z. Pan"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": "Springer eBooks",
+      "cited_by": 248,
+      "url": "https://doi.org/10.1007/978-3-540-92673-3_3",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2157735936",
+      "title": "An Introduction to the Resource Description Framework",
+      "authors": [
+        "Eric Miller"
+      ],
+      "more_authors": false,
+      "year": 1998,
+      "venue": "Bulletin of the American Society for Information Science and Technology",
+      "cited_by": 268,
+      "url": "https://doi.org/10.1002/bult.105",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bult.105",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bult.105",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3192290435",
+      "title": "Resource Description Framework (RDF): Concepts and Abstract Syntax",
+      "authors": [
+        "Graham Klyne",
+        "Jeremy J. Carroll"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": null,
+      "cited_by": 2318,
+      "url": "https://openalex.org/W3192290435",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1972793074",
+      "title": "Resource description framework: metadata and its applications",
+      "authors": [
+        "K. Selçuk Candan",
+        "Huan Liu",
+        "Reshma Suvarna"
+      ],
+      "more_authors": false,
+      "year": 2001,
+      "venue": "ACM SIGKDD Explorations Newsletter",
+      "cited_by": 349,
+      "url": "https://doi.org/10.1145/507533.507536",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1524639827",
+      "title": "RDF (Resource Description Framework)",
+      "authors": [
+        "Anna van Raaphorst"
+      ],
+      "more_authors": false,
+      "year": 2006,
+      "venue": null,
+      "cited_by": 44,
+      "url": "https://openalex.org/W1524639827",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2480868904",
+      "title": "Access control and the Resource Description Framework: A survey",
+      "authors": [
+        "Sabrina Kirrane",
+        "Alessandra Mileo",
+        "Stefan Decker"
+      ],
+      "more_authors": false,
+      "year": 2016,
+      "venue": "Semantic Web",
+      "cited_by": 86,
+      "url": "https://doi.org/10.3233/sw-160236",
+      "oa_url": "https://www.semantic-web-journal.net/system/files/swj1280.pdf",
+      "pdf_url": "https://www.semantic-web-journal.net/system/files/swj1280.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2109792768",
+      "title": "A Fuzzy Semantics for the Resource Description Framework",
+      "authors": [
+        "Mauro Mazzieri",
+        "Aldo Franco Dragoni"
+      ],
+      "more_authors": false,
+      "year": 2008,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 51,
+      "url": "https://doi.org/10.1007/978-3-540-89765-1_15",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1496208045",
+      "title": "A Conceptual Graph Model for W3C Resource Description Framework",
+      "authors": [
+        "Olivier Corby",
+        "Rose Dieng",
+        "Cédric Hébert"
+      ],
+      "more_authors": false,
+      "year": 2000,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 118,
+      "url": "https://doi.org/10.1007/10722280_32",
+      "oa_url": "https://inria.hal.science/hal-01531230",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2485503522",
+      "title": "The Resource Description Framework",
+      "authors": [
+        "Glen Hart",
+        "Catherine Dolbear"
+      ],
+      "more_authors": false,
+      "year": 2013,
+      "venue": "CRC Press eBooks",
+      "cited_by": 5,
+      "url": "https://doi.org/10.1201/b13877-6",
+      "oa_url": "https://doi.org/10.1201/b13877-6",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1596295448",
+      "title": "The Resource Description Framework (RDF) and its Vocabulary Description Language RDFS",
+      "authors": [
+        "Brian McBride"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": "Springer eBooks",
+      "cited_by": 292,
+      "url": "https://doi.org/10.1007/978-3-540-24750-0_3",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    }
+  ]
+}

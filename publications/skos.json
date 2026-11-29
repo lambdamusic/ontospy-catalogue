@@ -1,0 +1,173 @@
+{
+  "format_version": "0.1",
+  "id": "skos",
+  "generated": "2026-11-29T18:28:50Z",
+  "source": "OpenAlex",
+  "search": "\"Simple Knowledge Organization System\" SKOS",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W2259172389",
+      "title": "SKOS Simple Knowledge Organization System Reference",
+      "authors": [
+        "Alistair Miles",
+        "Sean Bechhofer"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": "Research Explorer (The University of Manchester)",
+      "cited_by": 1022,
+      "url": "https://openalex.org/W2259172389",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2183679927",
+      "title": "SKOS Simple Knowledge Organization System Primer",
+      "authors": [
+        "Antoine Isaac",
+        "Edward Summers"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": "Digital Academic REpository of VU University Amsterdam (Vrije Universiteit Amsterdam)",
+      "cited_by": 137,
+      "url": "https://openalex.org/W2183679927",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2138129943",
+      "title": "Key choices in the design of Simple Knowledge Organization System (SKOS)",
+      "authors": [
+        "Thomas R. Baker",
+        "Sean Bechhofer",
+        "Antoine Isaac"
+      ],
+      "more_authors": true,
+      "year": 2013,
+      "venue": "Journal of Web Semantics",
+      "cited_by": 164,
+      "url": "https://doi.org/10.1016/j.websem.2013.05.001",
+      "oa_url": "https://doi.org/10.1016/j.websem.2013.05.001",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4312932207",
+      "title": "Simple Knowledge Organization System (SKOS)",
+      "authors": [
+        "A. P. Smith"
+      ],
+      "more_authors": false,
+      "year": 2022,
+      "venue": "KNOWLEDGE ORGANIZATION",
+      "cited_by": 21,
+      "url": "https://doi.org/10.5771/0943-7444-2022-5-371",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1553483553",
+      "title": "Advantages of thesaurus representation using the Simple Knowledge Organization System (SKOS) compared with proposed alternatives",
+      "authors": [
+        "Juan-Antonio Pastor-Sánchez",
+        "Francisco Javier Martínez Méndez",
+        "José Vicente Rodríguez Muñoz"
+      ],
+      "more_authors": false,
+      "year": 2009,
+      "venue": "Information Research",
+      "cited_by": 70,
+      "url": "https://openalex.org/W1553483553",
+      "oa_url": "https://files.eric.ed.gov/fulltext/EJ869364.pdf",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4238644953",
+      "title": "Extending the simple knowledge organization system for concept management in vocabulary development applications",
+      "authors": [
+        "Joseph Timothy Tennis",
+        "Stuart A. Sutton"
+      ],
+      "more_authors": false,
+      "year": 2007,
+      "venue": "Journal of the American Society for Information Science and Technology",
+      "cited_by": 28,
+      "url": "https://doi.org/10.1002/asi.20702",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/asi.20702",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/asi.20702",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2464541142",
+      "title": "Supply chain knowledge management supported by a simple knowledge organization system",
+      "authors": [
+        "Cristian Aarón Rodríguez-Enríquez",
+        "Giner Alor‐Hernández",
+        "Jezreel Mejía-Miranda"
+      ],
+      "more_authors": true,
+      "year": 2016,
+      "venue": "Electronic Commerce Research and Applications",
+      "cited_by": 32,
+      "url": "https://doi.org/10.1016/j.elerap.2016.06.004",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2067472918",
+      "title": "Assessing and Improving the Quality of SKOS Vocabularies",
+      "authors": [
+        "Osma Suominen",
+        "Christian Mader"
+      ],
+      "more_authors": false,
+      "year": 2013,
+      "venue": "Journal on Data Semantics",
+      "cited_by": 62,
+      "url": "https://doi.org/10.1007/s13740-013-0026-0",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4404916254",
+      "title": "Modeling Indonesian Thesaurus on Simple Knowledge Organization System",
+      "authors": [
+        "Budi Susanto",
+        "Michael Himawan Handoko",
+        "Gloria Virginia"
+      ],
+      "more_authors": false,
+      "year": 2024,
+      "venue": "International Conference on Technology Innovation and Its Applications (ICTIIA)",
+      "cited_by": 0,
+      "url": "https://doi.org/10.1109/ictiia61827.2024.10761928",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1981920898",
+      "title": "Interchanging lexical resources on the Semantic Web",
+      "authors": [
+        "John Philip McCrae",
+        "Guadalupe Aguado-de-Cea",
+        "Paul Buitelaar"
+      ],
+      "more_authors": true,
+      "year": 2012,
+      "venue": "Language Resources and Evaluation",
+      "cited_by": 276,
+      "url": "https://doi.org/10.1007/s10579-012-9182-3",
+      "oa_url": "https://oa.upm.es/14463/1/06.lemon-lre-final.pdf",
+      "pdf_url": "https://oa.upm.es/14463/1/06.lemon-lre-final.pdf",
+      "pinned": false
+    }
+  ]
+}

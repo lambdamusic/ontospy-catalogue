@@ -10,6 +10,11 @@
 # servers that negotiate content), only_own_subjects (drop triples whose subject is an IRI
 # outside `namespaces`: for sources that declare other vocabularies' terms as stubs).
 # A description here replaces the ontology's own in the index and the catalogue.
+# publications (optional): how to find papers about the ontology in OpenAlex, for the app's
+# Publications list; see publications.py. `search` (terms), `pin` (DOIs listed first),
+# `exclude` (DOIs never listed), `title_only` (match the terms in titles only). Only the
+# query lives here; the papers go in the generated site/publications/<id>.json. Entries
+# without one (where no search finds papers about the ontology itself) get no list.
 #
 # To suggest an ontology, open a pull request adding an entry. Check the licence first.
 
@@ -18,6 +23,9 @@
 - id: rdf
   title: RDF Concepts Vocabulary
   homepage: https://www.w3.org/TR/rdf11-concepts/
+  publications:
+    search: "\"Resource Description Framework\""
+    title_only: true
   licence: W3C-20150513
   licence_url: https://www.w3.org/copyright/software-license-2015/
   sources: [https://www.w3.org/1999/02/22-rdf-syntax-ns.ttl]
@@ -29,6 +37,8 @@
   title: RDF Schema
   description: The vocabulary for describing classes and properties in RDF, the base that OWL and SKOS build on.
   homepage: https://www.w3.org/TR/rdf-schema/
+  publications:
+    search: "\"RDF Schema\" RDFS"
   licence: W3C-20150513
   licence_url: https://www.w3.org/copyright/software-license-2015/
   sources: [https://www.w3.org/2000/01/rdf-schema.ttl]
@@ -39,6 +49,9 @@
 - id: owl
   title: OWL 2 Schema Vocabulary
   homepage: https://www.w3.org/TR/owl2-overview/
+  publications:
+    search: "\"OWL 2\" web ontology language"
+    pin: [10.1016/j.websem.2008.05.001]
   licence: W3C-20150513
   licence_url: https://www.w3.org/copyright/software-license-2015/
   version: "2 (2009-11-15)"
@@ -50,6 +63,8 @@
 - id: skos
   title: SKOS Simple Knowledge Organization System
   homepage: https://www.w3.org/TR/skos-reference/
+  publications:
+    search: "\"Simple Knowledge Organization System\" SKOS"
   licence: W3C-20150513
   licence_url: https://www.w3.org/copyright/software-license-2015/
   sources: [https://www.w3.org/2004/02/skos/core.rdf]
@@ -59,6 +74,8 @@
   title: DCMI Metadata Terms
   description: The Dublin Core terms for describing resources (title, creator, date, subject, licence...), used across the web of data.
   homepage: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
+  publications:
+    search: "\"Dublin Core\" metadata"
   licence: CC-BY-4.0
   licence_url: https://www.dublincore.org/about/copyright/
   sources: [https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl]
@@ -67,6 +84,8 @@
 - id: foaf
   title: FOAF Vocabulary
   homepage: http://xmlns.com/foaf/spec/
+  publications:
+    search: "\"Friend of a Friend\" FOAF"
   licence: CC-BY-1.0
   licence_url: http://xmlns.com/foaf/spec/
   sources: [http://xmlns.com/foaf/spec/index.rdf]
@@ -75,6 +94,8 @@
 - id: prov-o
   title: PROV-O, the PROV Ontology
   homepage: https://www.w3.org/TR/prov-o/
+  publications:
+    search: "\"PROV-O\" provenance ontology"
   licence: W3C-20150513
   licence_url: https://www.w3.org/copyright/software-license-2015/
   sources: [https://www.w3.org/ns/prov-o.ttl]
@@ -83,6 +104,9 @@
 - id: dcat
   title: Data Catalog Vocabulary (DCAT) 3
   homepage: https://www.w3.org/TR/vocab-dcat-3/
+  publications:
+    search: "\"Data Catalog Vocabulary\""
+    title_only: true
   licence: CC-BY-4.0
   licence_url: https://www.w3.org/ns/dcat3.ttl
   sources: [https://www.w3.org/ns/dcat3.ttl]
@@ -102,6 +126,9 @@
   title: Schema.org
   description: The shared vocabulary for structured data on web pages, used by search engines. Core and pending terms; terms of other vocabularies it maps to are external.
   homepage: https://schema.org/
+  publications:
+    search: "schema.org structured data vocabulary"
+    pin: [10.1145/2844544]
   # pinned to a release, so the version is right; bump both together
   version: "30.1"
   licence: CC-BY-SA-3.0
@@ -114,6 +141,8 @@
   title: FIBO Foundations (FND)
   description: The Financial Industry Business Ontology's foundations, every FND module of the release.
   homepage: https://spec.edmcouncil.org/fibo/
+  publications:
+    search: "\"Financial Industry Business Ontology\""
   version: 2026Q3
   licence: MIT
   licence_url: https://github.com/edmcouncil/fibo/blob/master/LICENSE
@@ -125,6 +154,8 @@
   title: FIBO Business Entities (BE)
   description: The Financial Industry Business Ontology's business entities, every BE module of the release. Builds on FIBO FND.
   homepage: https://spec.edmcouncil.org/fibo/
+  publications:
+    search: "\"Financial Industry Business Ontology\" business entities legal entity"
   version: 2026Q3
   licence: MIT
   licence_url: https://github.com/edmcouncil/fibo/blob/master/LICENSE

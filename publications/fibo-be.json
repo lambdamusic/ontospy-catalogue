@@ -1,0 +1,175 @@
+{
+  "format_version": "0.1",
+  "id": "fibo-be",
+  "generated": "2026-11-29T18:28:54Z",
+  "source": "OpenAlex",
+  "search": "\"Financial Industry Business Ontology\" business entities legal entity",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W2602620885",
+      "title": "Application of the Financial Industry Business Ontology (FIBO) for development of a financial organization ontology",
+      "authors": [
+        "Gabriela Petrová",
+        "Тузовский Анатолий Федорович",
+        "N V Aksenova"
+      ],
+      "more_authors": false,
+      "year": 2017,
+      "venue": "Journal of Physics Conference Series",
+      "cited_by": 22,
+      "url": "https://doi.org/10.1088/1742-6596/803/1/012116",
+      "oa_url": "https://iopscience.iop.org/article/10.1088/1742-6596/803/1/012116/pdf",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1742-6596/803/1/012116/pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4206676199",
+      "title": "An Infrastructure for Collaborative Ontology Development: Lessons Learned from Developing the Financial Industry Business Ontology (FIBO)",
+      "authors": [
+        "Dean Allemang",
+        "Paweł Garbacz",
+        "Przemysław Grądzki"
+      ],
+      "more_authors": true,
+      "year": 2021,
+      "venue": "Frontiers in artificial intelligence and applications",
+      "cited_by": 7,
+      "url": "https://doi.org/10.3233/faia210375",
+      "oa_url": "https://ebooks.iospress.nl/pdf/doi/10.3233/FAIA210375",
+      "pdf_url": "https://ebooks.iospress.nl/pdf/doi/10.3233/FAIA210375",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3166915941",
+      "title": "Extraction and Representation of Financial Entities from Text",
+      "authors": [
+        "Tim Repke",
+        "Ralf Krestel"
+      ],
+      "more_authors": false,
+      "year": 2021,
+      "venue": "Springer eBooks",
+      "cited_by": 18,
+      "url": "https://doi.org/10.1007/978-3-030-66891-4_11",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-66891-4_11.pdf",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-66891-4_11.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4226478622",
+      "title": "Semantic Interoperability Framework for Digital Finance Applications",
+      "authors": [
+        "Giovanni Di Orio",
+        "Guilherme Brito",
+        "Pedro Maló"
+      ],
+      "more_authors": false,
+      "year": 2022,
+      "venue": "Springer eBooks",
+      "cited_by": 0,
+      "url": "https://doi.org/10.1007/978-3-030-94590-9_4",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-94590-9_4.pdf",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-94590-9_4.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2786583679",
+      "title": "Semantic ontologies and financial reporting: An application of the FIBO",
+      "authors": [
+        "Oliver Browne",
+        "Nenad B. Krdzavac",
+        "Philip O’Reilly"
+      ],
+      "more_authors": true,
+      "year": 2017,
+      "venue": "Cork Open Research Archive (University College Cork, Ireland)",
+      "cited_by": 3,
+      "url": "https://openalex.org/W2786583679",
+      "oa_url": "https://ceur-ws.org/Vol-2050/FOMI_paper_1.pdf",
+      "pdf_url": "https://ceur-ws.org/Vol-2050/FOMI_paper_1.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4417507449",
+      "title": "Automated transformation of financial regulations into SBVR: an ontology-based and natural language processing approach",
+      "authors": [
+        "Anderson Aparecido dos Santos",
+        "Paulo Sérgio Muniz Silva"
+      ],
+      "more_authors": false,
+      "year": 2026,
+      "venue": "Artificial Intelligence and Law",
+      "cited_by": 1,
+      "url": "https://doi.org/10.1007/s10506-026-09532-7",
+      "oa_url": "https://www.researchsquare.com/article/rs-8301991/latest.pdf",
+      "pdf_url": "https://www.researchsquare.com/article/rs-8301991/latest.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3004088657",
+      "title": "Toward an Ontology of Commercial Exchange",
+      "authors": [
+        "Jonathan Vajda",
+        "Eric C. Merrell",
+        "Barry Smith"
+      ],
+      "more_authors": false,
+      "year": 2019,
+      "venue": "CEUR Workshop Proceedings",
+      "cited_by": 2,
+      "url": "https://openalex.org/W3004088657",
+      "oa_url": "http://ceur-ws.org/Vol-2518/paper-SOLEE7.pdf",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4309044733",
+      "title": "Claims, Debt and Equity in REA With FIBO Extensions",
+      "authors": [
+        "Michael G. Bennett",
+        "Maxwell R. Gillmore",
+        "Robert A. Nehmer"
+      ],
+      "more_authors": false,
+      "year": 2022,
+      "venue": "Journal of Applied Business and Economics",
+      "cited_by": 0,
+      "url": "https://doi.org/10.33423/jabe.v24i5.5549",
+      "oa_url": "https://articlegateway.com/index.php/JABE/article/download/5549/5270",
+      "pdf_url": "https://articlegateway.com/index.php/JABE/article/download/5549/5270",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W7217281896",
+      "title": "Bridging the Probabilistic-Deterministic Divide: A Neuro-Symbolic Architecture for Verifiable Regulatory Compliance in Generative Financial Agents",
+      "authors": [
+        "Nisha Wadhawan, Dr. Ritika, Mr. Chaman Kumar, Ms. Jyoti Saluja, Mr. Nitesh Khandelwal, Dr. Rahul Tripathi,",
+        "Ritika",
+        "Chaman Kumar"
+      ],
+      "more_authors": true,
+      "year": 2026,
+      "venue": "European Economic Letters (EEL)",
+      "cited_by": 0,
+      "url": "https://openalex.org/W7217281896",
+      "oa_url": "https://eelet.org.uk/index.php/journal/article/download/4106/3668",
+      "pdf_url": "https://eelet.org.uk/index.php/journal/article/download/4106/3668",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2483066870",
+      "title": "Towards a Science of Emerging Media",
+      "authors": [
+        "Barry Smith"
+      ],
+      "more_authors": false,
+      "year": 2015,
+      "venue": "PhilPapers (PhilPapers Foundation)",
+      "cited_by": 1,
+      "url": "https://openalex.org/W2483066870",
+      "oa_url": "https://philpapers.org/archive/SMITAS-8.pdf",
+      "pdf_url": "https://philpapers.org/archive/SMITAS-8.pdf",
+      "pinned": false
+    }
+  ]
+}

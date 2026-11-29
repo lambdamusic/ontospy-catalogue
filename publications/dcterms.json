@@ -1,0 +1,164 @@
+{
+  "format_version": "0.1",
+  "id": "dcterms",
+  "generated": "2026-11-29T18:28:50Z",
+  "source": "OpenAlex",
+  "search": "\"Dublin Core\" metadata",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W1740034975",
+      "title": "Dublin Core Metadata for Resource Discovery",
+      "authors": [
+        "Stuart L. Weibel",
+        "John Kunze",
+        "Carl Lagoze"
+      ],
+      "more_authors": true,
+      "year": 1998,
+      "venue": null,
+      "cited_by": 464,
+      "url": "https://doi.org/10.17487/rfc2413",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2053998130",
+      "title": "The Dublin Core: A Simple Content Description Model for Electronic Resources",
+      "authors": [
+        "Stuart L. Weibel"
+      ],
+      "more_authors": false,
+      "year": 1997,
+      "venue": "Bulletin of the American Society for Information Science and Technology",
+      "cited_by": 199,
+      "url": "https://doi.org/10.1002/bult.70",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1660115731",
+      "title": "Encoding Dublin Core Metadata in HTML",
+      "authors": [
+        "John Kunze"
+      ],
+      "more_authors": false,
+      "year": 1999,
+      "venue": null,
+      "cited_by": 39,
+      "url": "https://doi.org/10.17487/rfc2731",
+      "oa_url": "https://www.rfc-editor.org/rfc/pdfrfc/rfc2731.txt.pdf",
+      "pdf_url": "https://www.rfc-editor.org/rfc/pdfrfc/rfc2731.txt.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W267028340",
+      "title": "Dublin Core Metadata Element Set",
+      "authors": [
+        "重雄 杉本"
+      ],
+      "more_authors": false,
+      "year": 1999,
+      "venue": "IPSJ SIG Notes",
+      "cited_by": 23,
+      "url": "https://openalex.org/W267028340",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W1905463797",
+      "title": "The 4th Dublin Core Metadata Workshop Report",
+      "authors": [
+        "Stuart L. Weibel",
+        "Renato Iannella",
+        "Warwick S. Cathro"
+      ],
+      "more_authors": false,
+      "year": 1997,
+      "venue": null,
+      "cited_by": 26,
+      "url": "https://openalex.org/W1905463797",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2049048791",
+      "title": "A Grammar of Dublin Core",
+      "authors": [
+        "Thomas R. Baker"
+      ],
+      "more_authors": false,
+      "year": 2000,
+      "venue": "D-Lib Magazine",
+      "cited_by": 92,
+      "url": "https://doi.org/10.1045/october2000-baker",
+      "oa_url": "https://doi.org/10.1045/october2000-baker",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2089433175",
+      "title": "International Conference on Dublin Core and Metadata Applications 2004",
+      "authors": [
+        "Mary Wu"
+      ],
+      "more_authors": false,
+      "year": 2005,
+      "venue": "Library Hi Tech News",
+      "cited_by": 27,
+      "url": "https://doi.org/10.1108/07419050510588197",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2039231973",
+      "title": "Internet Search Engines’ Response to Metadata Dublin Core Implementation",
+      "authors": [
+        "Jin Zhang",
+        "Alexandra Dimitroff"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": "Journal of Information Science",
+      "cited_by": 30,
+      "url": "https://doi.org/10.1177/0165551504045851",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2189138836",
+      "title": "Metadata and the Dublin Core by",
+      "authors": [
+        "Alan Burk"
+      ],
+      "more_authors": false,
+      "year": null,
+      "venue": null,
+      "cited_by": 0,
+      "url": "https://openalex.org/W2189138836",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2517256004",
+      "title": "Introduction of Dublin Core Metadata.",
+      "authors": [
+        "Kazuyo WATANABE"
+      ],
+      "more_authors": false,
+      "year": 2001,
+      "venue": "Journal of Information Processing and Management",
+      "cited_by": 4,
+      "url": "https://doi.org/10.1241/johokanri.43.976",
+      "oa_url": "https://www.jstage.jst.go.jp/article/johokanri/43/11/43_11_976/_pdf",
+      "pdf_url": "https://www.jstage.jst.go.jp/article/johokanri/43/11/43_11_976/_pdf",
+      "pinned": false
+    }
+  ]
+}

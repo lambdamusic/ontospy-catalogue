@@ -1,0 +1,107 @@
+{
+  "format_version": "0.1",
+  "id": "dcat",
+  "generated": "2026-11-29T18:28:52Z",
+  "source": "OpenAlex",
+  "search": "\"Data Catalog Vocabulary\"",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W4389937362",
+      "title": "The W3C Data Catalog Vocabulary, Version 2: Rationale, Design Principles, and Uptake",
+      "authors": [
+        "Riccardo Albertoni",
+        "David Browning",
+        "Simón Cox"
+      ],
+      "more_authors": true,
+      "year": 2024,
+      "venue": "Data Intelligence",
+      "cited_by": 47,
+      "url": "https://doi.org/10.1162/dint_a_00241",
+      "oa_url": "https://direct.mit.edu/dint/article-pdf/doi/10.1162/dint_a_00241/2197651/dint_a_00241.pdf",
+      "pdf_url": "https://direct.mit.edu/dint/article-pdf/doi/10.1162/dint_a_00241/2197651/dint_a_00241.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W7128181370",
+      "title": "Extension of Data Catalog Vocabulary for Federating Open Datasets in Data Spaces",
+      "authors": [
+        "Adriana Morejón",
+        "Lucia Espona Pernas",
+        "Alberto Berenguer"
+      ],
+      "more_authors": true,
+      "year": 2025,
+      "venue": "Communications in computer and information science",
+      "cited_by": 0,
+      "url": "https://doi.org/10.1007/978-3-032-05727-3_11",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4220897806",
+      "title": "Use of the Data Catalog Vocabulary (DCAT) for the Description of Metadata According to the ATMODAT Standard",
+      "authors": [
+        "Anette Ganske",
+        "Angelina Kraft"
+      ],
+      "more_authors": false,
+      "year": 2022,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "cited_by": 0,
+      "url": "https://doi.org/10.5281/zenodo.6346069",
+      "oa_url": "https://zenodo.org/record/6346070",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W7239612695",
+      "title": "Improving Semantic Expressiveness in Data Catalogs: Applying Ontological Patterns to Data Catalog Vocabulary Relations",
+      "authors": [
+        "Vânia Borges",
+        "Natalia Queiroz de Oliveira",
+        "María Luiza Machado Campos"
+      ],
+      "more_authors": true,
+      "year": 2026,
+      "venue": "CEUR Workshop Proceedings",
+      "cited_by": 0,
+      "url": "https://openalex.org/W7239612695",
+      "oa_url": "https://ceur-ws.org/Vol-4177/paper9.pdf",
+      "pdf_url": "https://ceur-ws.org/Vol-4177/paper9.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4389817628",
+      "title": "Semantic Cataloging of Public Services Using Basic Government Vocabularies and the Data Catalog Vocabulary for a Unified European Digital Market",
+      "authors": [
+        "Eleni Papadopoulou",
+        "Evangelos Sakkopoulos"
+      ],
+      "more_authors": false,
+      "year": 2023,
+      "venue": "International Conference on Information, Intelligence, Systems & Applications (IISA)",
+      "cited_by": 3,
+      "url": "https://doi.org/10.1109/iisa59645.2023.10345951",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3157075008",
+      "title": "O Data Catalog Vocabulary (DCAT) para a publicação de dados de pesquisa nos princípios Linked Data",
+      "authors": [
+        "Kazumi Tomoyose"
+      ],
+      "more_authors": false,
+      "year": 2021,
+      "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+      "cited_by": 2,
+      "url": "https://openalex.org/W3157075008",
+      "oa_url": "https://repositorio.ufscar.br/bitstreams/6b12dc01-582d-4a7e-bdc9-34f6d07e3b5a/download",
+      "pdf_url": null,
+      "pinned": false
+    }
+  ]
+}

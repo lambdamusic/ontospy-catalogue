@@ -1,0 +1,173 @@
+{
+  "format_version": "0.1",
+  "id": "fibo-fnd",
+  "generated": "2026-11-29T18:28:53Z",
+  "source": "OpenAlex",
+  "search": "\"Financial Industry Business Ontology\"",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W1976846597",
+      "title": "The financial industry business ontology: Best practice for big data",
+      "authors": [
+        "Mike Bennett"
+      ],
+      "more_authors": false,
+      "year": 2013,
+      "venue": "Journal of Banking Regulation",
+      "cited_by": 148,
+      "url": "https://doi.org/10.1057/jbr.2013.13",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2602620885",
+      "title": "Application of the Financial Industry Business Ontology (FIBO) for development of a financial organization ontology",
+      "authors": [
+        "Gabriela Petrová",
+        "Тузовский Анатолий Федорович",
+        "N V Aksenova"
+      ],
+      "more_authors": false,
+      "year": 2017,
+      "venue": "Journal of Physics Conference Series",
+      "cited_by": 22,
+      "url": "https://doi.org/10.1088/1742-6596/803/1/012116",
+      "oa_url": "https://iopscience.iop.org/article/10.1088/1742-6596/803/1/012116/pdf",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1742-6596/803/1/012116/pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4206676199",
+      "title": "An Infrastructure for Collaborative Ontology Development: Lessons Learned from Developing the Financial Industry Business Ontology (FIBO)",
+      "authors": [
+        "Dean Allemang",
+        "Paweł Garbacz",
+        "Przemysław Grądzki"
+      ],
+      "more_authors": true,
+      "year": 2021,
+      "venue": "Frontiers in artificial intelligence and applications",
+      "cited_by": 7,
+      "url": "https://doi.org/10.3233/faia210375",
+      "oa_url": "https://ebooks.iospress.nl/pdf/doi/10.3233/FAIA210375",
+      "pdf_url": "https://ebooks.iospress.nl/pdf/doi/10.3233/FAIA210375",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2528776439",
+      "title": "Automating Financial Regulatory Compliance Using Ontology+Rules and Sunflower",
+      "authors": [
+        "Reginald Ford",
+        "Grit Denker",
+        "Daniel Elenius"
+      ],
+      "more_authors": true,
+      "year": 2016,
+      "venue": "International Conference on Semantic Systems",
+      "cited_by": 8,
+      "url": "https://doi.org/10.1145/2993318.2993329",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4226478622",
+      "title": "Semantic Interoperability Framework for Digital Finance Applications",
+      "authors": [
+        "Giovanni Di Orio",
+        "Guilherme Brito",
+        "Pedro Maló"
+      ],
+      "more_authors": false,
+      "year": 2022,
+      "venue": "Springer eBooks",
+      "cited_by": 0,
+      "url": "https://doi.org/10.1007/978-3-030-94590-9_4",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-94590-9_4.pdf",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-94590-9_4.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2786583679",
+      "title": "Semantic ontologies and financial reporting: An application of the FIBO",
+      "authors": [
+        "Oliver Browne",
+        "Nenad B. Krdzavac",
+        "Philip O’Reilly"
+      ],
+      "more_authors": true,
+      "year": 2017,
+      "venue": "Cork Open Research Archive (University College Cork, Ireland)",
+      "cited_by": 3,
+      "url": "https://openalex.org/W2786583679",
+      "oa_url": "https://ceur-ws.org/Vol-2050/FOMI_paper_1.pdf",
+      "pdf_url": "https://ceur-ws.org/Vol-2050/FOMI_paper_1.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3209039452",
+      "title": "Standards for Knowledge Graphs in the Financial Sector",
+      "authors": [
+        "Michael G. Bennett"
+      ],
+      "more_authors": false,
+      "year": 2021,
+      "venue": "Lecture notes in networks and systems",
+      "cited_by": 2,
+      "url": "https://doi.org/10.1007/978-3-030-89906-6_47",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3095028791",
+      "title": "A Core Ontology for Economic Exchanges",
+      "authors": [
+        "Daniele Porello",
+        "Giancarlo Guizzardi",
+        "Tiago Prince Sales"
+      ],
+      "more_authors": true,
+      "year": 2020,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 23,
+      "url": "https://doi.org/10.1007/978-3-030-62522-1_27",
+      "oa_url": "https://link.springer.com/chapter/10.1007/978-3-030-62522-1_27",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W3004088657",
+      "title": "Toward an Ontology of Commercial Exchange",
+      "authors": [
+        "Jonathan Vajda",
+        "Eric C. Merrell",
+        "Barry Smith"
+      ],
+      "more_authors": false,
+      "year": 2019,
+      "venue": "CEUR Workshop Proceedings",
+      "cited_by": 2,
+      "url": "https://openalex.org/W3004088657",
+      "oa_url": "http://ceur-ws.org/Vol-2518/paper-SOLEE7.pdf",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4400991253",
+      "title": "An industry ontology for risk data aggregation reporting",
+      "authors": [
+        "Mike Bennett"
+      ],
+      "more_authors": false,
+      "year": 2016,
+      "venue": "Journal of securities operations & custody",
+      "cited_by": 7,
+      "url": "https://doi.org/10.69554/chli6506",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    }
+  ]
+}

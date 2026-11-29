@@ -6,6 +6,9 @@ the licence and the size, and write the site that the ontospy-ios app downloads 
     site/catalogue.json                       one record per ontology (its manifest, plus
                                               url, sha256, content_sha256 and sizes)
     site/indexes/<id>.ontospy-sqlite.gz       the indexes, gzip-compressed
+    site/publications/<id>.json               papers about the ontology: copies of the
+                                              committed publications/<id>.json, refreshed
+                                              on demand by publications.py
     site/index.html                           a plain list, for people
 
 Usage:
@@ -36,6 +39,8 @@ import yaml
 
 from ontospy.index import build_index, read_manifest, dump_index
 
+import publications
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 CATALOGUE = os.path.join(HERE, "catalogue.yml")
 CACHE = os.path.join(HERE, "build", "sources")
@@ -52,7 +57,7 @@ LICENCES = {
 
 REQUIRED = ("id", "title", "licence", "licence_url", "homepage")
 OPTIONAL = ("description", "version", "namespaces", "include_base_schemas", "bundled",
-            "accept", "sources", "fibo", "only_own_subjects")
+            "accept", "sources", "fibo", "only_own_subjects", "publications")
 
 FIBO_TREE = "https://api.github.com/repos/edmcouncil/fibo/git/trees/master_%s?recursive=1"
 FIBO_SPEC = "https://spec.edmcouncil.org/fibo/ontology/master/%s/%s"
@@ -83,6 +88,8 @@ def load_catalogue():
             fail("%s: give either `sources` or `fibo`, not both or neither" % e["id"])
         if e.get("only_own_subjects") and not e.get("namespaces"):
             fail("%s: only_own_subjects needs `namespaces`" % e["id"])
+        for error in publications.check(e):
+            fail("%s: %s" % (e["id"], error))
     return entries
 
 
@@ -254,6 +261,10 @@ def main():
     os.makedirs(os.path.join(SITE, "indexes"), exist_ok=True)
     out_dir = os.path.join(HERE, "build", "indexes")
     records = [build_entry(e, out_dir) for e in chosen]
+    listed = publications.copy_to_site(chosen, SITE)
+    for r in records:
+        if r["id"] in listed:
+            r["publications"] = "publications/%s.json" % r["id"]
     write_site(records)
 
 

@@ -1,0 +1,193 @@
+{
+  "format_version": "0.1",
+  "id": "schema-org",
+  "generated": "2026-11-29T18:28:53Z",
+  "source": "OpenAlex",
+  "search": "schema.org structured data vocabulary",
+  "works": [
+    {
+      "openalex": "https://openalex.org/W2196674927",
+      "title": "Schema.org: evolution of structured data on the web",
+      "authors": [
+        "Ramanathan V. Guha",
+        "Dan Brickley",
+        "Steve Macbeth"
+      ],
+      "more_authors": false,
+      "year": 2016,
+      "venue": "Communications of the ACM",
+      "cited_by": 618,
+      "url": "https://doi.org/10.1145/2844544",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": true
+    },
+    {
+      "openalex": "https://openalex.org/W2024233596",
+      "title": "A Web-scale Study of the Adoption and Evolution of the schema.org Vocabulary over Time",
+      "authors": [
+        "Robert Meusel",
+        "Christian Bizer",
+        "Heiko Paulheim"
+      ],
+      "more_authors": false,
+      "year": 2015,
+      "venue": "International Conference on Web Intelligence, Mining and Semantics",
+      "cited_by": 58,
+      "url": "https://doi.org/10.1145/2797115.2797124",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2567764556",
+      "title": "Extending the Schema.org Vocabulary for More Expressive Accommodation Annotations",
+      "authors": [
+        "Elias Kärle",
+        "Umutcan Şimşek",
+        "Zaenal Akbar"
+      ],
+      "more_authors": true,
+      "year": 2017,
+      "venue": "Springer eBooks",
+      "cited_by": 19,
+      "url": "https://doi.org/10.1007/978-3-319-51168-9_3",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W151101049",
+      "title": "WYSIWYM Authoring of Structured Content Based on Schema.org",
+      "authors": [
+        "Ali Khalili",
+        "Sören Auer"
+      ],
+      "more_authors": false,
+      "year": 2013,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 35,
+      "url": "https://doi.org/10.1007/978-3-642-41154-0_32",
+      "oa_url": "https://zenodo.org/record/3411206",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2296640092",
+      "title": "Medical and transmission vector vocabulary alignment with Schema.org.",
+      "authors": [
+        "William P. Smith",
+        "Alan R. Chappell",
+        "Courtney D. Corley"
+      ],
+      "more_authors": false,
+      "year": 2015,
+      "venue": "CEUR Workshop Proceedings",
+      "cited_by": 3,
+      "url": "https://openalex.org/W2296640092",
+      "oa_url": "http://ceur-ws.org/Vol-1515/regular11.pdf",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W188679339",
+      "title": "Structuring Library Data on the Web with Schema.org: We're On It!",
+      "authors": [
+        "Dan Scott"
+      ],
+      "more_authors": false,
+      "year": 2014,
+      "venue": "HIMALAYA",
+      "cited_by": 0,
+      "url": "https://openalex.org/W188679339",
+      "oa_url": "http://stuff.coffeecode.net/2014/structured_data_on_it",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4367310562",
+      "title": "The Web Data Commons Schema.org Data Set Series",
+      "authors": [
+        "Alexander Brinkmann",
+        "Anna Primpeli",
+        "Christian Bizer"
+      ],
+      "more_authors": false,
+      "year": 2023,
+      "venue": "International World Wide Web Conference (WWW)",
+      "cited_by": 25,
+      "url": "https://doi.org/10.1145/3543873.3587331",
+      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3543873.3587331",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3543873.3587331",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4303453173",
+      "title": "An Analysis of Crosswalks from Research Data Schemas to Schema.org",
+      "authors": [
+        "Mingfang Wu",
+        "S.M. Richard",
+        "Chantelle Verhey"
+      ],
+      "more_authors": true,
+      "year": 2023,
+      "venue": "Data Intelligence",
+      "cited_by": 26,
+      "url": "https://doi.org/10.1162/dint_a_00186",
+      "oa_url": "https://direct.mit.edu/dint/article-pdf/doi/10.1162/dint_a_00186/2070157/dint_a_00186.pdf",
+      "pdf_url": "https://direct.mit.edu/dint/article-pdf/doi/10.1162/dint_a_00186/2070157/dint_a_00186.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2669449768",
+      "title": "Domain Specific Semantic Validation of Schema.org Annotations",
+      "authors": [
+        "Umutcan Şimşek",
+        "Elias Kärle",
+        "Omar Holzknecht"
+      ],
+      "more_authors": true,
+      "year": 2018,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 29,
+      "url": "https://doi.org/10.1007/978-3-319-74313-4_31",
+      "oa_url": "https://arxiv.org/pdf/1706.06384",
+      "pdf_url": "https://arxiv.org/pdf/1706.06384",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2794633016",
+      "title": "Representing GeoData for Tourism with Schema.org",
+      "authors": [
+        "Oleksandra Panasiuk",
+        "Zaenal Akbar",
+        "Thibault Gerrier"
+      ],
+      "more_authors": true,
+      "year": 2018,
+      "venue": "International Conference on Geographical Information Systems Theory, Applications and Management (GISTAM)",
+      "cited_by": 10,
+      "url": "https://doi.org/10.5220/0006755102390246",
+      "oa_url": "https://doi.org/10.5220/0006755102390246",
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W4321781609",
+      "title": "One schema to rule them all: How Schema.org models the world of search",
+      "authors": [
+        "Andrew Iliadis",
+        "Amelia Acker",
+        "Wesley Stevens"
+      ],
+      "more_authors": true,
+      "year": 2023,
+      "venue": "Journal of the Association for Information Science and Technology",
+      "cited_by": 49,
+      "url": "https://doi.org/10.1002/asi.24744",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/asi.24744",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/asi.24744",
+      "pinned": false
+    }
+  ]
+}
