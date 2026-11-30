@@ -15,9 +15,12 @@ The `publications` block of an entry:
 
     publications:
       search: "\"Friend of a Friend\" FOAF"   # OpenAlex search terms
-      pin: [10.1145/2844544]                  # DOIs always listed first, in this order
-      exclude: []                             # DOIs never listed
+      pin: [10.1145/2844544]                  # works always listed first, in this order
+      exclude: []                             # works never listed
       title_only: true                        # match the terms in titles only (optional)
+
+Works in `pin` and `exclude` are DOIs (10.1145/2844544) or, for works without one,
+OpenAlex ids (W3042009500).
 
 Set OPENALEX_API_KEY to use a key's own budget; without one, requests share a small free
 budget per IP address (a full refresh needs a few hundred credits of the 1,000 a day).
@@ -57,8 +60,9 @@ def check(entry):
     if unknown:
         errors.append("publications: unknown keys %s" % ", ".join(sorted(unknown)))
     for key in ("pin", "exclude"):
-        if not all(isinstance(d, str) and d.startswith("10.") for d in p.get(key, [])):
-            errors.append("publications.%s: DOIs like 10.1145/2844544" % key)
+        if not all(isinstance(d, str) and (d.startswith("10.") or re.fullmatch(r"W\d+", d))
+                   for d in p.get(key, [])):
+            errors.append("publications.%s: DOIs like 10.1145/2844544, or OpenAlex ids like W3042009500" % key)
     return errors
 
 
@@ -74,6 +78,20 @@ def get(path, params):
 
 def doi_key(doi):
     return (doi or "").lower().replace("https://doi.org/", "")
+
+
+def work_key(ref):
+    """A pin or exclude entry as it compares with keys(): a DOI or an OpenAlex id"""
+    return ref if re.fullmatch(r"W\d+", ref) else doi_key(ref)
+
+
+def keys(w):
+    return {doi_key(w.get("doi")), w["id"].replace("https://openalex.org/", "")} - {""}
+
+
+def lookup(ref):
+    path = "/works/" + ref if re.fullmatch(r"W\d+", ref) else "/works/doi:" + ref
+    return get(path, {"select": FIELDS})
 
 
 def plain(text):
@@ -102,15 +120,15 @@ def work(w, pinned=False):
 
 def fetch_entry(entry):
     p = entry["publications"]
-    pins = [get("/works/doi:" + d, {"select": FIELDS}) for d in p.get("pin", [])]
+    pins = [lookup(r) for r in p.get("pin", [])]
     query = ({"filter": "title.search:" + p["search"]} if p.get("title_only")
              else {"search": p["search"]})
     hits = get("/works", dict(query, **{"per-page": CANDIDATES, "select": FIELDS}))["results"]
-    skip = {doi_key(d) for d in p.get("pin", []) + p.get("exclude", [])}
+    skip = {work_key(r) for r in p.get("pin", []) + p.get("exclude", [])}
     found, seen_titles = [], {plain(w.get("display_name")).lower() for w in pins}
     for w in hits:
         title = plain(w.get("display_name")).lower()
-        if (w.get("type") in SKIP_TYPES or doi_key(w.get("doi")) in skip
+        if (w.get("type") in SKIP_TYPES or keys(w) & skip
                 or not title or title in seen_titles):
             continue
         seen_titles.add(title)   # the same paper, deposited twice

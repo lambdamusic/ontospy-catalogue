@@ -39,6 +39,8 @@
   homepage: https://www.w3.org/TR/rdf-schema/
   publications:
     search: "\"RDF Schema\" RDFS"
+    pin: [W3042009500]                  # the W3C RDF Schema recommendation, no DOI
+    exclude: [10.1007/3-540-48005-6_7, 10.1002/0470858060.ch5, W2154687603]  # Sesame (twice), a store that supports RDFS; the W3C spec again
   licence: W3C-20150513
   licence_url: https://www.w3.org/copyright/software-license-2015/
   sources: [https://www.w3.org/2000/01/rdf-schema.ttl]

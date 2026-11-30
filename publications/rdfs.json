@@ -1,26 +1,24 @@
 {
   "format_version": "0.1",
   "id": "rdfs",
-  "generated": "2026-11-29T18:28:48Z",
+  "generated": "2026-11-30T09:49:09Z",
   "source": "OpenAlex",
   "search": "\"RDF Schema\" RDFS",
   "works": [
     {
-      "openalex": "https://openalex.org/W1812636409",
-      "title": "Sesame: A Generic Architecture for Storing and Querying RDF and RDF Schema",
+      "openalex": "https://openalex.org/W3042009500",
+      "title": "RDF Vocabulary Description Language 1.0 : RDF Schema. W3C Proposed Recommendation",
       "authors": [
-        "Jeen Broekstra",
-        "Arjohn Kampman",
-        "Frank van Harmelen"
+        "Dan Brickley"
       ],
       "more_authors": false,
-      "year": 2002,
-      "venue": "Lecture notes in computer science",
-      "cited_by": 1240,
-      "url": "https://doi.org/10.1007/3-540-48005-6_7",
+      "year": 2004,
+      "venue": null,
+      "cited_by": 809,
+      "url": "https://openalex.org/W3042009500",
       "oa_url": null,
       "pdf_url": null,
-      "pinned": false
+      "pinned": true
     },
     {
       "openalex": "https://openalex.org/W1860650736",
@@ -40,21 +38,6 @@
       "pinned": false
     },
     {
-      "openalex": "https://openalex.org/W2154687603",
-      "title": "Rdf vocabulary description language 1.0 : Rdf schema",
-      "authors": [
-        "Dan Brickley"
-      ],
-      "more_authors": false,
-      "year": 2004,
-      "venue": null,
-      "cited_by": 553,
-      "url": "https://openalex.org/W2154687603",
-      "oa_url": null,
-      "pdf_url": null,
-      "pinned": false
-    },
-    {
       "openalex": "https://openalex.org/W2139813577",
       "title": "Minimal Deductive Systems for RDF",
       "authors": [
@@ -69,21 +52,6 @@
       "url": "https://doi.org/10.1007/978-3-540-72667-8_6",
       "oa_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-72667-8_6.pdf",
       "pdf_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-540-72667-8_6.pdf",
-      "pinned": false
-    },
-    {
-      "openalex": "https://openalex.org/W3042009500",
-      "title": "RDF Vocabulary Description Language 1.0 : RDF Schema. W3C Proposed Recommendation",
-      "authors": [
-        "Dan Brickley"
-      ],
-      "more_authors": false,
-      "year": 2004,
-      "venue": null,
-      "cited_by": 809,
-      "url": "https://openalex.org/W3042009500",
-      "oa_url": null,
-      "pdf_url": null,
       "pinned": false
     },
     {
@@ -164,6 +132,54 @@
       "url": "https://doi.org/10.1109/4236.877487",
       "oa_url": "https://research.vu.nl/ws/files/1740479/IEEE-IC00.pdf",
       "pdf_url": "https://research.vu.nl/ws/files/1740479/IEEE-IC00.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2624907881",
+      "title": "Web Ontology Language: OWL",
+      "authors": [
+        "Grigoris Antoniou",
+        "Frank van Harmelen"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": "Springer eBooks",
+      "cited_by": 872,
+      "url": "https://doi.org/10.1007/978-3-540-24750-0_4",
+      "oa_url": null,
+      "pdf_url": null,
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W169573825",
+      "title": "The Logic of Extensional RDFS",
+      "authors": [
+        "Enrico Franconi",
+        "Claudio Gutiérrez",
+        "Alessandro Mosca"
+      ],
+      "more_authors": true,
+      "year": 2013,
+      "venue": "Lecture notes in computer science",
+      "cited_by": 16,
+      "url": "https://doi.org/10.1007/978-3-642-41335-3_7",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41335-3_7.pdf",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41335-3_7.pdf",
+      "pinned": false
+    },
+    {
+      "openalex": "https://openalex.org/W2098828708",
+      "title": "Interpreting XML documents via an RDF schema ontology",
+      "authors": [
+        "Michel C. A. Klein"
+      ],
+      "more_authors": false,
+      "year": 2004,
+      "venue": "International Workshop on Database and Expert Systems Applications (DEXA)",
+      "cited_by": 68,
+      "url": "https://doi.org/10.1109/dexa.2002.1046008",
+      "oa_url": null,
+      "pdf_url": null,
       "pinned": false
     }
   ]
